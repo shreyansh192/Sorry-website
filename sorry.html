@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorry My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Background */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    z-index: -1;
+}
+
+/* Container */
+.container {
+    margin-top: 80px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* Photo */
+.photo img {
+    width: 250px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+button {
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.yes {
+    background: #00ff88;
+}
+
+.no {
+    background: red;
+    position: absolute;
+}
+
+/* Hearts */
+.heart {
+    position: fixed;
+    bottom: 0;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <h1>I'm Sorry ❤️ (my wife )</h1>
+
+    <p>
+        Dear (mera beta ) 💔<br><br>
+
+        Mujhse galti ho gayi...  
+        Shayad main tumhe samajh nahi paya 😔  
+        Par ek baat sach hai —  
+        Main tumse dil se pyaar karta hoon ❤️  
+
+        Tum meri life ka sabse important hissa ho,  
+        aur tumhare bina sab kuch adhoora lagta hai 😢  
+
+    </p>
+
+    <div class="photo">
+        <img src="shreyansh.jpg" alt="photo.jpg">
+    </div>
+
+    <h2>Kya tum mujhe maaf karogi? 😢</h2>
+
+    <button class="yes" onclick="yesClick()">Haan ❤️</button>
+    <button class="no" id="noBtn">Nahi 😒</button>
+
+    <h2 id="result"></h2>
+
+</div>
+
+<!-- Music -->
+<audio autoplay loop>
+    <source src="Ragini.mp3" type="music.mp3">
+</audio>
+
+<script>
+// NO button bhagega 😆
+let noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function() {
+    noBtn.style.top = Math.random() * window.innerHeight + "px";
+    noBtn.style.left = Math.random() * window.innerWidth + "px";
+});
+
+// YES click
+function yesClick() {
+    document.getElementById("result").innerHTML =
+    "Thank You ❤️ I Promise main tumhe kabhi hurt nahi karunga 😭💖";
+}
+
+// Floating hearts
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+}, 300);
+</script>
+
+</body>
+</html>
